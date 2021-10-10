@@ -4,7 +4,7 @@ Le site web se composera de :
 * 1 page de connexion.
 * 1 page d’inscription.
 * 1 homepage
-* 1 page d’énigme.
+* 1 page d’énigme (qui s'affichera via une pop-up depuis la homePage).
 * 1 page de classement
 * 1 page d’administration des énigmes
 * 1 page de validation des réponses
@@ -29,6 +29,9 @@ La page d’inscription comportera :
 La homepage comportera une série de 18 vignettes grisées
 Chaque jour, la vignette du jour se dégrise donnant l’accès à l’énigme via une pop-up.
 Dans le cas ou l’utilisateur serait un admin, la page présentera un lien vers la zone d’administration des énigmes et un lien vers la page de validation des réponses.
+
+Dans l'idée, le calendrier se présentera de cette manière
+![homePage](https://resize.prod.docfr.doc-media.fr/s/1200/img/var/doctissimo/storage/images/fr/www/famille/diaporamas/le-top-des-calendriers-de-l-avent-pour-les-enfants/calendrier-avent-bois-becquet/7473215-7-fre-FR/Calendrier-de-l-Avent-en-bois-Becquet.jpg)
  
 
 ## Page d’énigme
@@ -37,6 +40,8 @@ La page d’énigme se composera de
 -	une zone révélant la réponse à l’énigme. Cette zone ne s’affichera qu’au bout de 3 jours après la date de révélation de l’énigme.
 -	une zone de réponse
 -	Le nombre de point obtenue sur cette énigme.
+
+
 
 
 ## Page de classement
