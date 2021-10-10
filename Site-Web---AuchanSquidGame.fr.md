@@ -41,6 +41,8 @@ La page d’énigme se composera de
 -	une zone de réponse
 -	Le nombre de point obtenue sur cette énigme.
 
+Fond d'ecran : 
+![enigme](https://m.media-amazon.com/images/I/71w8oA1cqgL._AC_SL1106_.jpg)
 
 
 
