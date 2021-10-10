@@ -67,14 +67,14 @@ Si on change de date sans avoir sauvegarder, afficher un message de confirmation
 La page de validation de réponse permettra d’avoir la liste des réponses « non validée par les admin » pour chaque énigme.
 La page se présentera sous la forme :
 * Enigme du 01/01/2021
-> Pseudo : réponse : coche verte : croix rouge
-> Pseudo : réponse : coche verte : croix rouge
-> Pseudo : réponse : coche verte : croix rouge
+  *  Pseudo : réponse : coche verte : croix rouge
+  *  Pseudo : réponse : coche verte : croix rouge
+  *  Pseudo : réponse : coche verte : croix rouge
 
 * Enigme du 02/01/2021
-> Pseudo : réponse : coche verte : croix rouge
-> Pseudo : réponse : coche verte : croix rouge
-> Pseudo : réponse : coche verte : croix rouge
+   *  Pseudo : réponse : coche verte : croix rouge
+   *  Pseudo : réponse : coche verte : croix rouge
+   *  Pseudo : réponse : coche verte : croix rouge
 
 Il sera possible d’enrouler/dérouler chaque énigme afin d’y afficher la liste des réponses.
 Une fois une réponse « checkée » (si on clique sur la coche verte ou la croix rouge), elle ne réapparaitra plus au prochain affichage de cette page.
